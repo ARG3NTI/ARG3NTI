@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/JWNqdr4G/image1.jpg" height="350" style="width: 220; height; auto;" align="left">
+<img src="https://i.ibb.co/JWNqdr4G/image1.jpg" height="350" style="width: 200; height; auto;" align="left">
 <img src="https://i.ibb.co/5x226xFj/image3.jpg" height="350" style="width: 220; height; auto;" align="right">
 <img src="https://i.ibb.co/rRmgmfYd/image2.jpg" height="350" style="width: 220; height; auto;" align="right">
 
