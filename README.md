@@ -11,7 +11,7 @@ $\color{#9B0000}{\textup{I block/hide freely}}$
 
 ft student + employed <br> always on roblox or doing hw
 
-<img src="https://i.ibb.co/274mJkgP/s.png" alt="brah" border="0" style="width: 20%; height; auto;" align="center"> </div>
+<img src="https://i.ibb.co/274mJkgP/s.png" alt="brah" border="0" style="width: 10%; height; auto;" align="center"> </div>
 
 <img src="https://i.ibb.co/ccvwDtFm/d.png" alt="brah" border="0" style="width: 100%; height; auto;">
 <div>
