@@ -6,7 +6,7 @@
 
 DAZ + ANY PRNS <br> 19 || c+h enc || w2i <br> veinfei geek <br>
 
-I block/hide freely
+$\color{#9B0000}{\textup{I block/hide freely}}$
 
 ft student + employed <br> always on roblox or doing hw
 
