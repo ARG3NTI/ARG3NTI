@@ -9,7 +9,7 @@ DAZ + ANY PRNS <br> 19 || c+h enc || w2i <br> veinfei geek <br>
 
 $\color{#9B0000}{\textup{I block/hide freely}}$
 
-ft student + employed <br> always on roblox or doing hw
+ft uni student + employed <br> always on roblox or doing hw
 
 i love silent company pls
 
